@@ -1,0 +1,126 @@
+.notifications-page {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.page-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #1a1a1a;
+}
+
+.text-muted {
+  color: #6c757d;
+  font-size: 1rem;
+}
+
+.notifications-container {
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  border: 1px solid #e9ecef;
+  overflow: hidden;
+}
+
+.notification-card {
+  border-radius: 10px;
+  border: 1px solid #e9ecef;
+  transition: all 0.3s ease;
+  background: #fff;
+}
+
+.notification-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+  border-color: #d1e7ff;
+}
+
+.notification-avatar {
+  flex-shrink: 0;
+}
+
+.notification-content {
+  min-width: 0;
+}
+
+.notification-actions {
+  flex-shrink: 0;
+  margin-left: 16px;
+}
+
+.notification-error {
+  border-color: #ff4757 !important;
+  background-color: #fff5f5 !important;
+}
+
+/* Status tags */
+.status-pending {
+  background-color: #fff3cd !important;
+  color: #856404 !important;
+  border: 1px solid #ffeaa7 !important;
+}
+
+.status-approved {
+  background-color: #d4edda !important;
+  color: #155724 !important;
+  border: 1px solid #c3e6cb !important;
+}
+
+.status-rejected {
+  background-color: #f8d7da !important;
+  color: #721c24 !important;
+  border: 1px solid #f5c6cb !important;
+}
+
+.status-completed {
+  background-color: #d1ecf1 !important;
+  color: #0c5460 !important;
+  border: 1px solid #bee5eb !important;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .notifications-page {
+    padding: 15px;
+  }
+  
+  .page-title {
+    font-size: 1.75rem;
+  }
+  
+  .notification-card {
+    padding: 12px;
+  }
+  
+  .notification-content {
+    margin-left: 12px;
+  }
+  
+  .notification-actions {
+    margin-left: 8px;
+  }
+}
+
+@media (max-width: 576px) {
+  .notifications-page {
+    padding: 10px;
+  }
+  
+  .page-title {
+    font-size: 1.5rem;
+  }
+  
+  .d-flex {
+    flex-direction: column;
+  }
+  
+  .notification-actions {
+    margin-top: 12px;
+    margin-left: 0;
+  }
+  
+  .notification-card .ant-card-body {
+    padding: 12px;
+  }
+}
