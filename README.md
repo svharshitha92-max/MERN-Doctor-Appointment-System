@@ -93,20 +93,33 @@ A full-stack web application developed using the MERN stack to simplify and auto
 - Technology: MERN Stack
 
 ## ScrennShot
-<img width="1782" height="882" alt="image" src="https://github.com/user-attachments/assets/21acfe42-07d4-4024-92cd-4dcf1550a7ce" />
 ## Welcome page
+<img width="1782" height="882" alt="image" src="https://github.com/user-attachments/assets/21acfe42-07d4-4024-92cd-4dcf1550a7ce" />
 
-<img width="1326" height="897" alt="image" src="https://github.com/user-attachments/assets/e977d656-6edc-4a1d-b879-de0f34ef4130" />
 ## Login Page
+<img width="1326" height="897" alt="image" src="https://github.com/user-attachments/assets/e977d656-6edc-4a1d-b879-de0f34ef4130" />
 
-<img width="1566" height="925" alt="image" src="https://github.com/user-attachments/assets/055d153e-bc5f-4a6b-9285-0b95d9c64ea6" />
 ## Apply As a Doctor
+<img width="1566" height="925" alt="image" src="https://github.com/user-attachments/assets/055d153e-bc5f-4a6b-9285-0b95d9c64ea6" />
 
+## User Dashboard
+<img width="1885" height="891" alt="image" src="https://github.com/user-attachments/assets/4d150956-dc39-4cd8-8775-c4bcae06d3e0" />
 
+## Book Your Appointment
+<img width="1727" height="845" alt="image" src="https://github.com/user-attachments/assets/d6508918-22e1-4453-845e-d7ffc0302378" />
+## Doctor Dashboard
+<img width="1845" height="897" alt="image" src="https://github.com/user-attachments/assets/9e4099c2-ca78-4bbc-96d0-53443a1aaa8f" />
 
+## Appointment
+<img width="1827" height="890" alt="image" src="https://github.com/user-attachments/assets/edcee664-ea1f-49bc-adc6-245bf09cf912" />
 
+## Admin Dashboard
+<img width="1861" height="891" alt="image" src="https://github.com/user-attachments/assets/e82d1704-6c2d-4a3d-ab91-649f612fed8b" />
 
-
+## Doctor Management
+<img width="1900" height="842" alt="image" src="https://github.com/user-attachments/assets/dae919ba-520c-4c51-acfe-1ab48d6dda4a" />
+## UserProfile
+<img width="1832" height="900" alt="image" src="https://github.com/user-attachments/assets/76ce78ff-cffe-47c0-a4b0-5586f43ea5d1" />
 ## Developer
 
 **Harshitha S V**
