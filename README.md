@@ -85,6 +85,14 @@ A full-stack web application developed using the MERN stack to simplify and auto
 5. Doctor accepts or rejects the request.
 6. Patient receives a notification.
 7. Admin monitors system activities.
+## Instruction Run the Application
+
+1.Install Node.js/npm and make sure MongoDB is running locally, or configure a MongoDB connection in the project’s existing .env file.
+2.Open PowerShell in the project folder and run:
+  -npm install
+  -npm run client-install
+  -npm run dev
+3.Open http://localhost:3000 in your browser. The backend runs on port 5001.
 
 ## Project Information
 
