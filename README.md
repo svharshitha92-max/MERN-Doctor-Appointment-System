@@ -98,3 +98,8 @@ A full-stack web application developed using the MERN stack to simplify and auto
 
 CSE Graduate | Java Full Stack Developer | MERN Stack Developer
 
+
+
+<img width="1782" height="882" alt="image" src="https://github.com/user-attachments/assets/8bb0f056-7dad-4950-b3d6-43c00a446360" />
+
+
