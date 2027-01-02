@@ -4,8 +4,8 @@ A full-stack web application developed using the MERN stack to simplify and auto
 
 ## Tech Stack
 
--Frontend: React.js, Redux Toolkit, Ant Design, CSS
--Backend: Node.js, Express.js
+- Frontend: React.js, Redux Toolkit, CSS
+- Backend: Node.js, Express.js
 - Database: MongoDB
 - Authentication: JWT, Password Hashing
 - API: RESTful APIs
@@ -18,9 +18,6 @@ A full-stack web application developed using the MERN stack to simplify and auto
 - Doctor search and appointment booking.
 - Doctor availability and time slot management.
 - Appointment approval and rejection.
-- Notification and appointment reminder functionality.
-- Centralized state management using Redux Toolkit.
-- Responsive UI using Ant Design.
 - Admin panel for managing users, doctors, and appointments.
 
 ## User Roles
@@ -30,7 +27,7 @@ A full-stack web application developed using the MERN stack to simplify and auto
 - Search for doctors.
 - View available appointment slots.
 - Book appointments.
-- Receive appointment notifications.
+- Receive appointment.
 
 ### Doctor
 - Manage doctor profile.
@@ -65,7 +62,6 @@ A full-stack web application developed using the MERN stack to simplify and auto
 
 - Requires an internet connection.
 - Depends on updated doctor availability.
-- Notification delivery depends on external services.
 - Limited integration with existing hospital systems.
 
 ## Future Enhancements
@@ -85,6 +81,7 @@ A full-stack web application developed using the MERN stack to simplify and auto
 5. Doctor accepts or rejects the request.
 6. Patient receives a notification.
 7. Admin monitors system activities.
+   
 ## Instruction Run the Application
 
 1.Install Node.js/npm and make sure MongoDB is running locally, or configure a MongoDB connection in the project’s existing .env file.
