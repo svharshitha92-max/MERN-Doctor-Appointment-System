@@ -92,6 +92,21 @@ A full-stack web application developed using the MERN stack to simplify and auto
 - Project Type: Full Stack Web Application
 - Technology: MERN Stack
 
+## ScrennShot
+<img width="1782" height="882" alt="image" src="https://github.com/user-attachments/assets/21acfe42-07d4-4024-92cd-4dcf1550a7ce" />
+## Welcome page
+
+<img width="1326" height="897" alt="image" src="https://github.com/user-attachments/assets/e977d656-6edc-4a1d-b879-de0f34ef4130" />
+## Login Page
+
+<img width="1566" height="925" alt="image" src="https://github.com/user-attachments/assets/055d153e-bc5f-4a6b-9285-0b95d9c64ea6" />
+## Apply As a Doctor
+
+
+
+
+
+
 ## Developer
 
 **Harshitha S V**
@@ -100,6 +115,6 @@ CSE Graduate | Java Full Stack Developer | MERN Stack Developer
 
 
 
-<img width="1782" height="882" alt="image" src="https://github.com/user-attachments/assets/8bb0f056-7dad-4950-b3d6-43c00a446360" />
+
 
 
